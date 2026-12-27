@@ -1,0 +1,30 @@
+$primary-color: green;
+$background-color: lightyellow;
+$text-color: darkblue;
+
+body {
+    background-color: $background-color;
+    font-family: Arial, sans-serif;
+
+    h1 {
+        color: $primary-color;
+        text-align: center;
+    }
+
+    h2 {
+        color: $text-color;
+    }
+
+    p {
+        font-size: 18px;
+        color: black;
+    }
+
+    button {
+        background-color: $primary-color;
+        color: white;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 5px;
+    }
+}
